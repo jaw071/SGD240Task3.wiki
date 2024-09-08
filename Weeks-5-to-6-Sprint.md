@@ -8,7 +8,9 @@ To be able to work with Corgi Engine to develop my save and loading system I had
 
 There is also a barebones "minimal" level that only has the bare minimum for the engine to function correctly, that will likely serve as the basis for my test environment for my system.
 
+There was a serious fault with my GPU drivers on my main work pc, which completely messed with my schedule and work. Using an up to date AMD driver caused my computer to constantly crash, and I was unable to fix it for the entire second haf of the week. Following what I saw online was no help, and I eventaully had to reset my entire computer to install my drivers back up from scratch. 
+
 TODO
 - try out iteratively saving objects to an array and then a file
 
-Next sprint will be focused on loading a file into a scene
+Next sprint will be focused on implementing the saving and loading a file into a scene. Hopefully my computer is more stable for this sprint.
