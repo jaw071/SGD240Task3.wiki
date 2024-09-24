@@ -19,3 +19,9 @@ To start with, I knew the most important aspects to save was the gameobject's na
 `public string name;`\
 `public Vector3 position;`\
 `public Quaternion rotation;` \
+
+To actually start saving the objects, the script first creates a list called `SerializableGameObject`, and iterates through all the objects in the scene using the `SerializeGameObject` method. The main function that runs on start calls this function, then converts the list of serializable objects to a JSON format, then writes that data to a file that is accessible right in the same directory as the script. 
+
+There were surprisingly not many issues with the coding process itself, and the time it took to develop this far was slowed significantly only by problems with Unity and the git software I was using to sync my repository to github, my laptop and my pc. 
+
+Continuing from this point into the final development process, The script can definitely be modified to limit the extent to which it saves scene gameobjects. As of now, the scipt is saving the entire Canvas layer, which holds the UI elements that are not part of the "level" per se. I am very happy with the status of the project as of now however, and will be waiting for inclass feedback and instruction to help with more complex development of the eventually user interface I'm hoping to add to control the saving. The loading should also be convenient from this point, as the JSON file seems intuitive to work with. 
