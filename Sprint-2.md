@@ -16,6 +16,6 @@ I accomplish this goal, I did quite a lot of research over the week through offi
 6. https://docs.huihoo.com/unity/5.5/Documentation/Manual/script-Serialization.html. 
 
 To start with, I knew the most important aspects to save was the gameobject's name, its position, and its rotation. In the code, this is represented as: \
-`public string name;`
-`public Vector3 position;`
-`public Quaternion rotation;`
+`public string name;`\
+`public Vector3 position;`\
+`public Quaternion rotation;`\
