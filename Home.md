@@ -1,3 +1,5 @@
 Welcome to the SGD240 Task 3 wiki! This is the home page, see the links below to read the weekly sprint journals.
 
-[SPRINT 1](https://github.com/jaw071/SGD240Task3/wiki/Weeks-5-to-6-Sprint)
+[SPRINT 1](https://github.com/jaw071/SGD240Task3/wiki/Sprint-1)
+
+[SPRINT 2](https://github.com/jaw071/SGD240Task3/wiki/Sprint-2)
