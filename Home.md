@@ -5,7 +5,7 @@ Welcome to the SGD240 Task 3 wiki! This is the home page, see the links below to
 To actually get into the folder that holds the scripts and scenes follow these steps:
 
 1. Navigate to Assets/CorgiEngine/Minimal
-2. Make changes / add platform prefabs in the Minimal Level Saving scene
+2. Make add platform prefabs / move them around in the Minimal Level Saving scene
 3. Play the scene > check the file created in Assets
 4. Play the Minimal Level Loading scene in the Minimal folder
 5. Everything should load in.
